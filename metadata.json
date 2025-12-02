@@ -1,0 +1,7 @@
+{
+  "name": "ScribeAI - Intelligent Meeting Notes",
+  "description": "Transform meeting chaos into structured clarity. Record audio and let AI generate summaries, task lists, and follow-up emails instantly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
